@@ -76,6 +76,7 @@ GPU不同於傳統的CPU，如Intel i5或i7處理器，其核心數量較少，�
 雖然GPU在遊戲中以3D彩現而聞名，但它們對執行分析、深度學習和機器學習演算法尤其有用。
 GPU允許某些計算比傳統CPU上執行相同的計算速度快10倍至100倍。
 ```
+![200px-6600GT_GPU](https://user-images.githubusercontent.com/79679538/149110424-9eaca36a-b2aa-4029-b89d-9c8b8d506c41.jpg)
 
 ### 常見的兩種加速方式
 

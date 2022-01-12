@@ -20,8 +20,8 @@
 
 ### 另外幾種加速方式:
 
-1.多層次快取
-2.管線pipelipe機制
-3.多核心+Hyper-Threading
-4.螢幕顯示交給GPU
+1. 多層次快取
+2. 管線pipelipe機制
+3. 多核心+Hyper-Threading
+4. 螢幕顯示交給GPU
 

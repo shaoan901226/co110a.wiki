@@ -1,8 +1,12 @@
 # 心得報告
 
+資料來源:維基百科
+[前瞻加法器(CLA)設計之數位乘法器 李嘉龍(Chia-Lung Lee)、劉偉行*(Weihsing Liu)](http://nfudee.nfu.edu.tw/ezfiles/43/1043/img/326/dc7.pdf)
+
+
 ### 關於nand2tetris
 
-### 關於X86
+
 
 ### 關於加速
 ```

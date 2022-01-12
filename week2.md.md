@@ -174,3 +174,4 @@ CHIP Or8Way {
 ```
 ![DMux8Way](https://user-images.githubusercontent.com/79679538/148476830-36080663-ef53-4f0d-ad96-43a1673f7eb7.JPG)
 # 迪摩根定理&7段顯示器(18號)
+![AnyConv com__IMG_2149 (2)](https://user-images.githubusercontent.com/79679538/149085705-71a365af-ecce-443d-ae3a-156b94323341.jpg)
